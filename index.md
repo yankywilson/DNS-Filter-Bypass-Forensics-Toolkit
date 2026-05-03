@@ -26,7 +26,7 @@ Built during a real-world incident response engagement. Open source. Zero depend
 | `Capture-MemoryDump.ps1` | Volatile evidence collection |
 | `Remove-UserProfile.ps1` | Profile removal with verification |
 
-[**View the Repository →**](https://github.com/CHANGE_TO_YOUR_USERNAME/DNS-Filter-Bypass-Forensics-Toolkit)
+[**View the Repository →**](https://github.com/yankywilson/DNS-Filter-Bypass-Forensics-Toolkit)
 
 ---
 
