@@ -202,4 +202,4 @@ We've open-sourced the complete detection toolkit:
 
 *This post is based on a real incident response engagement. All identifying details have been removed. The detection toolkit is open source and available for use in any managed Windows environment.*
 
-[**Get the toolkit →**](https://github.com/CHANGE_TO_YOUR_USERNAME/DNS-Filter-Bypass-Forensics-Toolkit)
+[**Get the toolkit →**](https://github.com/yankywilson/DNS-Filter-Bypass-Forensics-Toolkit)
