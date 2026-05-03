@@ -1,0 +1,9 @@
+title: DNS Filter Bypass Forensics
+description: Defensive forensics toolkit for detecting and investigating DNS filter bypass activity on managed Windows endpoints.
+theme: jekyll-theme-hacker
+baseurl: ""
+url: ""
+markdown: kramdown
+
+plugins:
+  - jekyll-seo-tag
